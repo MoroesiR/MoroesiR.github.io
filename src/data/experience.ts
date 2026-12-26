@@ -8,11 +8,12 @@ export interface Role {
 
 export const experience: Role[] = [
   {
-    title: 'Junior software developer',
+    title: 'Acting IT Team Lead & Backend Software Developer',
     employer: 'Future Pro Technology',
-    location: 'Durban, KwaZulu-Natal',
-    period: 'February 2024 to now',
+    location: 'Durban, KwaZulu-Natal (Remote-Capable Team Workflow)',
+    period: 'February 2024 to now (Acting Lead since December 2026)',
     points: [
+      'Acting IT Team Lead since December 2026 for a team of three developers after the previous lead left—assigning and prioritizing tasks, reviewing pull requests, testing releases, and deploying to AWS while continuing hands-on backend development.',
       'Maintain and extend the internal loan management systems used by 12 companies, each on its own database schema, and set up a new system each time a company is brought on, with role based workflows for consultants, vetting, quality control, pay master, auditors, collections and HR.',
       'Work across both stacks the business runs on: PHP with MySQL on some of the systems, C# on .NET with React on others.',
       'Integrated the Nupay and Nedbank PayShap APIs for debit order mandates, loan disbursements, recruiter commissions and client refunds, with error handling and transaction logging so any issue can be traced afterwards.',
