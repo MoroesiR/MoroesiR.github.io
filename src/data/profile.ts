@@ -1,8 +1,8 @@
 export const profile = {
   name: 'Moroesi Ramodupi',
-  role: 'Software developer',
-  location: 'Durban, South Africa',
-  availability: 'Open to remote or Durban hybrid',
+  role: 'Backend Software Developer & Acting IT Team Lead',
+  location: 'Durban, South Africa (UTC+2 / EMEA Overlap)',
+  availability: 'Open to remote (SA & Global) or Durban hybrid',
   emails: ['moroesiramodupi@gmail.com'],
   portrait: '/portrait.jpg',
   cv: '/moroesi-ramodupi-cv.pdf',
@@ -10,12 +10,12 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/moroesi-ramodupi-654a4b25a',
   headline: 'I build the systems that lend money and keep track of it.',
   summary: [
-    'Since February 2024 I have worked on internal loan management systems for 12 companies, where consultants, vetting, quality control, pay master, auditors, collections and HR each work the same file from their own view. A new company means a new system to build.',
+    'Since February 2024 I have built and scaled internal loan management systems for 12 companies, where consultants, vetting, quality control, pay master, auditors, collections and HR each work the same file from their own view. Since December 2026 I have also served as Acting IT Team Lead for our three-developer team, overseeing code reviews, sprint priorities, and AWS releases.',
     'Not all of it is one stack. Some of the systems I work on are PHP and MySQL, others are C# on .NET with React in front, and the integrations run through both: Nupay debit order mandates and Nedbank PayShap payments, built so a payment can be retried without being paid twice, and traced afterwards.',
     'The part I enjoy is the part nobody demos. Anyone can show the happy path on a screen. What matters is what the system can tell you at half past four when a debit order came back unpaid and somebody has to explain why.',
   ],
   openTo:
-    'Looking for a backend or fintech role where I can keep building toward senior engineering. Durban based, open to remote work or a hybrid role in Durban. At work I am one of two developers moving our systems onto AWS, and in my own time I build CreditHub in Laravel.',
+    'Looking for a remote backend or fintech engineering role where I can keep building toward senior engineering. Based in Durban (UTC+2, aligned with EMEA/UK working hours) and open to global remote or Durban hybrid roles. Currently Acting IT Team Lead and co-leading our AWS cloud migration, while building CreditHub in Laravel in my own time.',
 }
 
 const STARTED = new Date(2024, 1)
