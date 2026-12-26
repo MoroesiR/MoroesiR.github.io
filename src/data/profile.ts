@@ -5,7 +5,7 @@ export const profile = {
   availability: 'Open to remote (SA & Global) or Durban hybrid',
   emails: ['moroesiramodupi@gmail.com'],
   portrait: '/portrait.jpg',
-  cv: '/moroesi-ramodupi-cv.pdf',
+  cv: '/Moroesi_Ramodupi_Remote_Backend_CV.pdf',
   github: 'https://github.com/MoroesiR',
   linkedin: 'https://www.linkedin.com/in/moroesi-ramodupi-654a4b25a',
   headline: 'I build the systems that lend money and keep track of it.',
